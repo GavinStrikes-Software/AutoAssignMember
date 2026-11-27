@@ -32,7 +32,7 @@ client.on('guildMemberAdd', async (member) => {
 
       
             await member.roles.add(role);
-            console.log(`gave member tole to ${member.user.tag}`);
+            console.log(`gave member role to ${member.user.tag}`);
         } catch (error) {
             console.error('error giving role:', error);
         }
